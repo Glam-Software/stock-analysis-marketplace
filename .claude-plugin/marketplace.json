@@ -1,0 +1,18 @@
+{
+  "name": "ai-labs-stock-analysis",
+  "owner": {
+    "name": "AI Labs"
+  },
+  "metadata": {
+    "description": "Stock analysis plugin for the AI lab (skill + subagent + hook)."
+  },
+  "plugins": [
+    {
+      "name": "stock-analysis",
+      "source": "./plugins/stock-analysis",
+      "description": "stock-report skill (HTML report per company) and stock-picker subagent (compare stocks and recommend one). Reports go to ./outputs and open automatically.",
+      "version": "1.0.0",
+      "keywords": ["stocks", "finance", "research", "report", "subagent"]
+    }
+  ]
+}

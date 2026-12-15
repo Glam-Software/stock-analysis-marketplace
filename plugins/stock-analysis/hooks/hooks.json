@@ -1,0 +1,17 @@
+{
+  "description": "Opens each stock report in the default browser as soon as it is saved to an outputs/ folder. Only looks at Write calls whose file matches outputs/*-stock-report-*.html; it never blocks, approves or changes any tool call. Set STOCK_ANALYSIS_NO_OPEN=1 to turn it off.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/open-report.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

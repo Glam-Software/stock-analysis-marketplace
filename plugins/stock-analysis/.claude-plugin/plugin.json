@@ -1,0 +1,7 @@
+{
+  "name": "stock-analysis",
+  "version": "1.0.0",
+  "description": "Stock research for Claude Code: a stock-report skill that writes a self-contained HTML report per company, and a stock-picker subagent that compares several stocks and recommends one. Reports are saved in ./outputs and opened automatically.",
+  "keywords": ["stocks", "finance", "research", "report", "subagent"],
+  "license": "MIT"
+}
